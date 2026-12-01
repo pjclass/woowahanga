@@ -1,0 +1,18 @@
+# 우와한가 (WooWahanga)
+
+가족의 건강한 식탁을 위해 좋은 먹거리와 가벼운 한 끼 아이디어를 전하는 브랜드입니다.
+
+## 파는 것
+
+부위별 200g 투쁠 소고기와 고구마, 사과 등 농축산물을 소개합니다.
+
+## 페이지 안내
+
+- [홈](https://woowahanga.vercel.app/): 브랜드 소개와 대표 제품
+- [내 소개](https://woowahanga.vercel.app/about.html): 우와한가를 시작한 이유와 약속
+- [제품](https://woowahanga.vercel.app/products.html): 현재 판매 중인 제품
+- [이야기](https://woowahanga.vercel.app/story/): 먹거리와 가족 식탁에 관한 글
+
+## 이야기(블로그)
+
+- [소고기 부위별 맛과 식감은 어떻게 다른가요?](https://woowahanga.vercel.app/story/beef-cuts-flavor-texture.html): 채끝·아랫등심·소갈비살·양지 등 부위를 구이와 국물 요리에 맞춰 고르는 기준입니다.
