@@ -3,3 +3,5 @@ output/
 
 .vercel
 .env*
+.codex-worktrees/
+assets/BBQ.mp4
