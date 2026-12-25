@@ -1,61 +1,29 @@
-# 우와한가(Oowahanga) 사무실 PC 인수인계
+# 우와한가 Oowahanga · 사무실 PC 인수인계 V5
 
-브랜드 영문명은 Oowahanga로 통일한다. 기존 도메인, GitHub 저장소, Vercel 프로젝트 ID와 이미지 경로는 실제 연결값을 사용한다.
+## 운영과 편집 기준
 
-## 먼저 확인할 사항
+- 운영 주소 https://oowahanga.vercel.app/ · Vercel 프로젝트 oowahanga. 기존 주소는 vercel.json이 같은 경로로 308 이동시킨다. 실제 GitHub 저장소 pjclass/woowahanga와 기존 이미지 파일명은 변경하지 않는다.
+- main의 a1d7366이 V5 제작 당시 운영 기준이다. 기존 공개 글 7편, 영상, 연락처, 스마트스토어 연결, 새 도메인과 관리자 아이콘을 포함한다.
+- transfer/office-pc에는 위 운영본과 추가 검토 글 7편을 합쳐 14편이 있다. 200g 분량, 배송 후 보관, 재냉동, 부위별 식감, 채끝살·아랫등심, 소갈비살, 양지국이다. 중복 소갈비살 초안은 별도 보존했다.
+- 새 작업은 매번 최신 origin/main에서 별도 브랜치로 시작한다. 검토본 전체를 main에 덮어쓰지 않는다. 기존 PR은 예전 기준일 수 있으므로 일괄 병합하지 않는다. 글감 30개 중 8개는 작성 완료로 표시했다. 다음 글감은 치마양지다. 미공개 글로 공개 본문에서 연결하지 않는다.
+- 검토 글을 발행할 때는 상품 구성과 식품 정보 출처, 작성자, 실제 공개일을 확인한다. 승인한 글만 최신 main에 옮기고 정적 페이지, 글 목록, 이전·다음 링크, 사이트맵, RSS, llms.txt를 함께 갱신한다. 관리자에서 JSON만 수정하면 정적 파일과 불일치할 수 있다. main 변경은 운영 배포로 이어질 수 있다.
 
-운영 주소는 https://oowahanga.vercel.app/ 이며 기존 Vercel 프로젝트 woowahanga를 유지한다. 이전 준비 기준 main은 56c719f이고 운영 화면과 다르다. transfer/office-pc에 운영본 f31257d의 영상, 연락처, 소고기 우선 카드와 기존 글 7편을 유지하고 7편을 더했다. 통합본을 main에 병합하면 운영 배포가 발생할 수 있다. 발행 승인 전에는 병합, 운영 배포, 도메인 변경을 하지 않는다.
+## 복원과 점검
 
-## Windows에서 시작
-
-1. Codex, Git, GitHub CLI, Node.js LTS 설치 후 같은 계정으로 로그인한다. 영상 재편집 시에만 FFmpeg가 필요하다. PowerShell에서 gh auth login 및 gh auth setup-git을 실행하고 gh auth status로 확인한다.
-2. 빈 상위 폴더에서 아래 명령을 실행한다.
+1. Windows에서 Codex, Git, GitHub CLI, Node.js 22 이상을 준비한다. 기존 작업이 있으면 보존하고 GitHub 로그인과 원격 브랜치를 확인한다.
+2. 새 폴더라면 아래 명령으로 두 브랜치를 가져온다. 기존 프로젝트가 있으면 같은 경로에 다시 복제하지 않는다.
 
 ```powershell
 git clone -b transfer/office-pc https://github.com/pjclass/woowahanga.git Run-Homepage
-Set-Location Run-Homepage
-git status -sb
-git log -1 --oneline
-gh pr list
-npx --yes http-server . -a 127.0.0.1 -p 8080 -c-1
+git -C Run-Homepage branch -a
+git -C Run-Homepage status -sb
 ```
 
-3. Codex에서 새 Run-Homepage 폴더를 연다. README의 로컬 주소에서 홈 영상과 소고기 → 고구마 → 사과, 최신 글 3개, 이야기 14개, 연락처와 모바일 메뉴를 확인한다. 서버 종료는 Ctrl+C. 원본 BBQ.mp4는 필요하면 별도 전달본에서 assets로 복사한다.
-4. Vercel CLI가 필요하면 npx vercel login 후 npx vercel link로 기존 팀의 woowahanga 프로젝트를 선택한다. 새 프로젝트를 만들지 않는다. 환경 변수와 GitHub 관리 토큰은 각 PC에서 재인증한다. 인증 파일은 Git에 올리지 않는다.
+3. 오프라인 복원은 첫 명령의 GitHub 주소를 ./office.bundle로 바꾼다. 복원 후 git -C Run-Homepage remote set-url origin https://github.com/pjclass/woowahanga.git 으로 되돌린다.
+4. Run-Homepage에서 README에 따라 로컬 서버를 구동한다. 홈 최신 글 3편, 한우·고구마·사과 순서와 구매 링크, 이야기 목록, 연락처, PC와 375px 영상을 확인한다. 실제 구매나 관리자 저장은 하지 않는다.
+5. Vercel CLI는 필요할 때만 기존 프로젝트 oowahanga에 연결한다. 새 프로젝트를 만들지 않는다. 계정 인증은 PC에서 별도로 한다. 사이트 폴더 밖의 자료는 배포하지 않는다.
+6. 글 작성 전 .agents/skills/runday-seo/SKILL.md 및 story/brand.md를 읽는다. V5 폴더에서 node ./seo-2/audit.mjs ./Run-Homepage 로 보조 점검할 수 있다. 공개 글 수는 검사하는 브랜치에 따라 다르다.
 
-## 통합 내역과 검토
+## 예약
 
-- 기존 PR #1~8은 서로 다른 시점의 main을 기반으로 한다. 개별 병합하면 글 목록이 되돌아갈 수 있다. 통합본 검토 후 대체된 PR만 정리한다. 기존 작업 브랜치와 별도 작업 폴더는 보존했다.
-- 추가 주제는 200g 분량, 배송 후 보관, 재냉동, 부위별 식감, 채끝살·아랫등심, 소갈비살, 양지국이다. 12월 2일 로컬 글을 복구했다. 동일 제목의 소갈비살은 PR #7의 12월 13일 판을 사용하고 12월 10일 초안은 별도 보관했다.
-- 글감 30개 중 8개 완료, 22개 남음. 다음 주제는 치마양지다. 제품명과 가격은 products.json 및 products.html의 Product 정보를 함께 확인한다.
-- 공개 전 관리자가 식품 보관·조리 지침과 출처, 200g 판매 구성, 기존 샘플 글 두 편의 실제 경험 여부 및 발행일을 검토한다. 데이터에 적힌 날짜를 유지했다. 추가 글의 실제 공개 시점과 다를 수 있다.
-- 승인 시에만 통합 브랜치를 main에 반영하고 GitHub 연결과 Vercel 운영 브랜치를 확인한다. 운영 주소의 story/posts.json, sitemap.xml, feed.xml, llms.txt와 최신 글을 재검증한다.
-
-## 예약 작업 전환
-
-이전 당시 노트북의 두 작업은 로컬 ACTIVE다. 기기 간 자동 동기화를 전제로 하지 않는다. 전달본의 seo/automation.toml과 seo-2/automation.toml에서 각각 prompt 전체와 rrule을 참고한다. memory.md는 과거 이력이다. 기존 PC 경로·project_id·모델 설정을 덮어쓰지 않는다.
-
-1. 기존 예약이 표시되는지 확인하고 전환 직전 노트북 예약을 일시정지한다. 삭제하지 않는다. 같은 예약이면 실행 PC와 프로젝트를 변경하고, 없으면 새 프로젝트에 동일 지침으로 등록한다. 두 기기에서 동시에 켜지 않는다.
-2. 한국 시간 매일 08시 블로그 작성, 월요일 09시 SEO 13항목 점검. PC와 앱을 켜고 절전을 방지한다. 각 작업은 별도 작업 트리를 권장한다.
-3. 두 작업 모두 원격 main을 기준으로 PR을 만들고 병합하지 않는다. main이 통합되기 전에는 새 PC에서 예약을 활성화하지 않는다. 기존 노트북도 구버전 기준 PR을 만들 수 있다. 이 기간에는 검토만 한다.
-4. 두 작업 각각 쓰기·푸시·PR·배포 없이 시험해 글감 중복, 경로, 로그인, 검색 파일 검사를 확인한다. 이후 메인 PC에서만 활성화하고 첫 실행 보고와 PR을 확인한다. 실패 시 새 예약을 중지하고 기존 설정과 비교한다.
-
-## SEO 점검 기록
-
-| 항목 | 결과 |
-|---|---|
-| 1 제목·설명 | 통과 |
-| 2 canonical | 통과 |
-| 3 OG | 통과 |
-| 4 제목 계층 | 통과, 동적 상세는 렌더링 후 검사 |
-| 5 이미지 alt | 통과 |
-| 6 JSON-LD와 제품 가격·이름 | 통과 |
-| 7 사이트맵 | 통과, 공개 주소 19개 |
-| 8 robots와 관리자 제외 | 통과 |
-| 9 llms.txt | 통과 |
-| 10 내부 경로·외부 링크 속성 | 통과 |
-| 11 글 URL·작성자·날짜 | 통과 |
-| 12 사실 근거 | 미완료, 샘플과 상품·식품 정보 검토 필요 |
-| 13 모바일 375px | 통과, 21개 화면 가로 넘침 없음 |
-
-글을 추가할 때 .agents/skills/runday-seo/SKILL.md와 story/brand.md를 먼저 읽고 story/ideas.md, posts.json, 정적 글 및 검색 파일을 함께 갱신한다. 관리자 페이지의 JSON 편집만으로 정적 HTML과 검색 파일이 완성되는지 별도 확인한다.
+노트북의 기존 두 작업은 일시정지했다. 메인 PC에서는 한국 시간 매일 08시 블로그, 월요일 09시 SEO 점검을 각각 별도 고정 대화에 연결한다. 설정 파일을 그대로 복구하지 않는다. 중복 실행 없이 PR까지만 생성하고 별도 승인 없이 병합·배포하지 않는다.
