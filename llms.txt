@@ -16,6 +16,7 @@
 
 ## 이야기(블로그)
 
+- [치마양지는 구이와 국거리 중 어디에 어울리나요?](https://oowahanga.vercel.app/story/chima-yangji-grill-or-soup.html): 치마양지와 치마살을 구분하고, 포장에 적힌 용도에 따라 오늘 저녁 메뉴를 골라 보세요.
 - [냉동 소고기는 냉장실에서 어떻게 해동하나요?](https://oowahanga.vercel.app/story/thaw-frozen-beef-in-fridge.html): 냉동 소고기를 실온에 두지 않고 냉장실에서 천천히 해동하는 순서와 상태 확인법을 정리했습니다.
 - [남편 주말 술안주, 소고기로 간단하게 무엇을 만들까요?](https://oowahanga.vercel.app/story/weekend-beef-snack.html): 소고기와 버섯, 양파를 한 팬에 볶아 주말 저녁에 부담 없이 차릴 수 있는 따뜻한 술안주를 소개합니다.
 - [구워 먹는 고구마 말고 아이 간식은 어떻게 만들까요?](https://oowahanga.vercel.app/story/sweet-potato-kids-snack.html): 익힌 고구마를 으깨 작게 빚는 고구마 치즈전을 만들어, 익숙한 재료를 새로운 아이 간식으로 즐기는 방법입니다.
