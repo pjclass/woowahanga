@@ -1,6 +1,18 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "woowahanga.vercel.app" }],
+      "destination": "https://oowahanga.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/story/",
+      "has": [{ "type": "host", "value": "woowahanga.vercel.app" }],
+      "destination": "https://oowahanga.vercel.app/story/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "woowahanga.vercel.app" }],
       "destination": "https://oowahanga.vercel.app/:path*",
