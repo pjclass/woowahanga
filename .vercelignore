@@ -1,0 +1,7 @@
+assets/BBQ.mp4
+.codex-worktrees/
+.playwright-cli/
+output/
+.env*
+HANDOVER.md
+.agents/
