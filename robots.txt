@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /story/admin.html
 
-Sitemap: https://woowahanga.vercel.app/sitemap.xml
+Sitemap: https://oowahanga.vercel.app/sitemap.xml

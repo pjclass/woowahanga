@@ -4,7 +4,7 @@
 
 ## 먼저 확인할 사항
 
-운영 주소는 https://woowahanga.vercel.app/ 이며 기존 Vercel 프로젝트 woowahanga를 유지한다. 이전 준비 기준 main은 56c719f이고 운영 화면과 다르다. transfer/office-pc에 운영본 f31257d의 영상, 연락처, 소고기 우선 카드와 기존 글 7편을 유지하고 7편을 더했다. 통합본을 main에 병합하면 운영 배포가 발생할 수 있다. 발행 승인 전에는 병합, 운영 배포, 도메인 변경을 하지 않는다.
+운영 주소는 https://oowahanga.vercel.app/ 이며 기존 Vercel 프로젝트 woowahanga를 유지한다. 이전 준비 기준 main은 56c719f이고 운영 화면과 다르다. transfer/office-pc에 운영본 f31257d의 영상, 연락처, 소고기 우선 카드와 기존 글 7편을 유지하고 7편을 더했다. 통합본을 main에 병합하면 운영 배포가 발생할 수 있다. 발행 승인 전에는 병합, 운영 배포, 도메인 변경을 하지 않는다.
 
 ## Windows에서 시작
 
